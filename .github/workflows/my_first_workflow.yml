@@ -1,7 +1,6 @@
 name: Shell commands
 on: [push]
 jobs:
-jobs:
   run-shell-command:
     runs-on: ${{ matrix.os }}
     strategy:
